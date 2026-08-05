@@ -12,7 +12,7 @@ A machine learning project that predicts stock price trends using three distinct
 | **Neural Network** | MLP Classifier (128→64→32) | Learns non-linear patterns in technical indicators |
 | **Linear Regression** | Time Series forecasting | Predicts next-day closing price using a sliding window |
 
-An **ensemble** of Naive Bayes + Neural Network is used for the final prediction vote.
+An **ensemble** of Naive Bayes + Neural Network which is used for the final prediction vote.
 
 ---
 
